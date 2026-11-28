@@ -13,7 +13,7 @@ assets/img/       hero-*.jpg (16:9), room-01…12.jpg (carousel), og.jpg (link p
 
 ## Hosting
 
-Any static host works. With Cloudflare Pages: connect this repo, leave the build command empty and set the output directory to `/`. Then add the custom domain under the project's **Custom domains** tab.
+Hosted on GitHub Pages from `main` (root). `CNAME` sets the custom domain loft.casavibra.xyz; DNS is a CNAME record `loft` → `danisbuilding.github.io` at Spaceship.
 
 ## Editing
 
